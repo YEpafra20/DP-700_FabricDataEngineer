@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Microsoft Fabric Data Engineering | DP-700 Master Course</title>
+  <meta name="description" content="Learn Microsoft Fabric data engineering with the DP-700 master course." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section class="auth-screen" id="authScreen" aria-labelledby="authTitle">
+    <div class="auth-left">
+      <a class="auth-brand" href="#" aria-label="DP-700 Microsoft Fabric course">
+        <span class="auth-brand-mark"><i></i><i></i><i></i></span>
+        <span><strong>MICROSOFT FABRIC</strong><small>DP-700 MASTER COURSE</small></span>
+      </a>
+
+      <div class="auth-intro">
+        <p class="auth-kicker"><span></span> MICROSOFT FABRIC · DATA ENGINEERING</p>
+        <h1 id="authTitle">MICROSOFT<br>FABRIC DATA<br><em>ENGINEERING.</em></h1>
+        <p class="auth-description">Ten focused sessions across the Fabric platform. Learn the tools, build your skills, and prepare for the DP-700 certification.</p>
+      </div>
+
+      <form class="auth-card" id="authForm">
+        <div class="auth-card-heading">
+          <div><small>COURSE ACCESS</small><h2>Welcome back</h2></div>
+          <span class="auth-lock" aria-hidden="true">↗</span>
+        </div>
+        <label for="authUser">User ID</label>
+        <input id="authUser" name="user" value="DP-700" readonly autocomplete="username" />
+        <div class="password-label"><label for="authPassword">Password</label><span>COURSE KEY</span></div>
+        <input id="authPassword" name="password" type="password" placeholder="Enter the course password" autocomplete="current-password" required />
+        <p class="password-hint">Password: <strong>Microsoft Fabric</strong></p>
+        <p class="auth-error" id="authError" role="alert" hidden>That password isn't right. Try the course key shown above.</p>
+        <button class="auth-submit" type="submit">Launch the course <span>→</span></button>
+        <p class="auth-disclaimer">Demo access only · Access is remembered on this device for 7 days; this browser-only gate does not protect sensitive data.</p>
+      </form>
+      <p class="auth-footer"><span>DP-700</span><span>MICROSOFT FABRIC DATA ENGINEERING</span></p>
+    </div>
+
+    <div class="auth-right">
+      <div class="workload-orbit" aria-hidden="true"></div>
+      <div class="auth-workloads" id="authWorkloads" aria-label="Microsoft Fabric workloads"></div>
+      <div class="auth-side-note"><span>01 — 10</span><span>YOUR DATA ENGINEERING JOURNEY</span></div>
+    </div>
+  </section>
+
+  <div class="app-shell" id="appShell" hidden>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark"><span></span><span></span><span></span></div>
+      <div>
+        <strong>DP-700</strong>
+        <small>MASTER COURSE</small>
+      </div>
+    </div>
+
+    <label class="lesson-search">
+      <span aria-hidden="true">⌕</span>
+      <input id="lessonSearch" type="search" placeholder="Find a lesson..." autocomplete="off" aria-label="Find a lesson" />
+      <kbd>/</kbd>
+    </label>
+
+    <nav class="lesson-nav" id="lessonNav" aria-label="Course lessons"></nav>
+
+    <div class="sidebar-footer">
+      <div class="progress-ring" id="progressRing"><span>0%</span></div>
+      <div><strong>Course progress</strong><small id="progressText">0 of 10 complete</small></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-button menu-button" id="menuButton" aria-label="Open menu">☰</button>
+      <div class="topbar-center">
+        <span class="live-dot"></span>
+        <span id="headerDay">DAY 1</span>
+        <span class="topbar-divider"></span>
+        <strong id="headerTitle">Microsoft Fabric Architecture</strong>
+      </div>
+      <div class="topbar-actions">
+        <button class="icon-button" id="themeButton" aria-label="Toggle theme">☼</button>
+      </div>
+    </header>
+
+    <div class="content">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span id="dayPill">DAY 1</span><span id="duration">FOUNDATIONS</span></div>
+          <h1 id="lessonTitle">Microsoft Fabric: Complete Architecture</h1>
+          <p id="lessonSubtitle">Understand the complete Microsoft Fabric ecosystem, from workspaces and OneLake to the workloads that power modern data engineering.</p>
+        </div>
+        <div class="hero-stat">
+          <span>LESSON</span>
+          <strong id="lessonNumber">01</strong>
+          <small>of 10</small>
+        </div>
+      </section>
+
+      <section class="player-card">
+        <div class="video-shell">
+          <iframe id="videoFrame" title="Lesson video" src="about:blank" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <div class="player-footer">
+          <div class="lesson-actions">
+            <button id="completeButton" class="complete-button" type="button">✓ <span>Mark complete</span></button>
+            <button id="previousButton" class="step-button" type="button" aria-label="Previous lesson">←</button>
+            <button id="nextButton" class="step-button" type="button">Next lesson <span>→</span></button>
+          </div>
+          <div class="resource-actions">
+          <a id="youtubeLink" href="https://www.youtube.com/watch?v=KUVvgW5d1K0" target="_blank" rel="noreferrer" class="youtube-link">
+            <span class="youtube-icon">▶</span> Watch on YouTube
+          </a>
+          <a id="githubLink" href="https://github.com/amitchandakpbi/powerbi" target="_blank" rel="noreferrer" class="github-link">
+            <span>‹/›</span> GitHub resources
+          </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="workloads-section" aria-label="Microsoft Fabric workloads">
+        <div class="workloads-heading">
+          <div><span>ONE UNIFIED PLATFORM</span><h2>Microsoft Fabric workloads</h2></div>
+          <p>Explore the tools powering modern data engineering</p>
+        </div>
+        <div class="workload-grid" id="workloadTools"></div>
+      </section>
+
+      <section class="details-grid">
+        <article class="panel overview-panel">
+          <div class="panel-heading">
+            <span class="panel-icon">◎</span>
+            <h2>Lesson overview</h2>
+          </div>
+          <p id="overviewText"></p>
+          <ul class="key-list" id="keyList"></ul>
+        </article>
+
+        <aside class="panel resources-panel">
+          <div class="panel-heading">
+            <span class="panel-icon">↗</span>
+            <h2>Resources</h2>
+          </div>
+          <div id="resourceLinks"></div>
+        </aside>
+      </section>
+
+      <section class="lesson-body" aria-label="Lesson details">
+        <div class="content-sections" id="contentSections"></div>
+      </section>
+
+      <section class="panel study-notes">
+        <div class="notes-heading">
+          <div class="panel-heading">
+            <span class="panel-icon">✎</span>
+            <h2>My lesson notes</h2>
+          </div>
+          <span class="notes-private">Saved on this device</span>
+        </div>
+        <textarea id="lessonNotes" maxlength="5000" placeholder="Capture key takeaways, questions, or revision notes for this lesson..." aria-label="Personal notes for this lesson"></textarea>
+        <div class="notes-footer">
+          <span id="notesStatus" role="status">Notes stay in this browser</span>
+          <span id="notesCount">0 / 5000</span>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="gallerySection">
+        <div class="gallery-track" id="galleryTrack"></div>
+      </section>
+    </div>
+    <footer class="app-footer">
+      <div class="footer-brand"><span class="footer-mark">F</span><span><strong>DP-700 MASTER COURSE</strong><small>MICROSOFT FABRIC DATA ENGINEERING</small></span></div>
+      <span class="footer-copy">A learning workspace for Microsoft Fabric</span>
+      <a class="footer-link" href="https://github.com/amitchandakpbi/powerbi" target="_blank" rel="noreferrer">Course resources <span>↗</span></a>
+    </footer>
+  </main>
+
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="image-viewer" id="imageViewer" aria-hidden="true">
+    <button class="viewer-close" id="viewerClose" type="button" aria-label="Close image viewer">×</button>
+    <img id="viewerImage" alt="" />
+  </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
