@@ -428,7 +428,7 @@ document.querySelector("#authForm").addEventListener("submit",event=>{
   const userId=document.querySelector("#authUser").value.trim();
   const password=document.querySelector("#authPassword");
   const authError=document.querySelector("#authError");
-  if(userId!=="DP-700"||password.value!=="Microsoft Fabric"){
+  if(userId!=="DP-700"||password.value!=="Fabric"){
     authError.hidden=false;
     password.setAttribute("aria-invalid","true");
     password.focus();
